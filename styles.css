@@ -79,18 +79,18 @@ a:focus-visible,
   flex-direction: column;
   align-items: flex-start;
   margin: 0;
-  padding: max(76px, calc((min(370px, 50vh) - 88px) / 2)) 0;
+  padding: max(60px, calc((min(370px, 50vh) - 120px) / 2)) 0;
   list-style: none;
 }
 
 .menu-list li {
-  min-height: 88px;
+  min-height: 0;
   scroll-snap-align: center;
 }
 
 .menu-link {
   display: flex;
-  min-height: 160px;
+  min-height: 120px;
   align-items: center;
   color: rgb(255 255 255 / 30%);
   font-family: var(--serif);
@@ -517,7 +517,7 @@ a:focus-visible,
   }
 
   .menu-list {
-    padding-block: max(76px, calc((min(370px, 50vh) - 88px) / 2));
+    padding-block: max(60px, calc((min(370px, 50vh) - 120px) / 2));
   }
 
   .menu-link {

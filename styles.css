@@ -25,7 +25,18 @@ body {
 
 .page-body {
   color: #000000;
-  background: var(--blue);
+  background-color: var(--blue);
+}
+
+.page-body,
+.menu-page {
+  background-image:
+    radial-gradient(circle at 54px 97px, rgb(255 255 255 / 52%) 0 1px, transparent 1.5px),
+    radial-gradient(circle at 311px 266px, rgb(255 255 255 / 38%) 0 2px, transparent 2.8px),
+    radial-gradient(circle at 118px 407px, rgb(255 255 255 / 46%) 0 1.5px, transparent 2.2px);
+  background-size: 540px 470px, 730px 630px, 890px 810px;
+  background-position: 0 0, 140px 70px, 320px 210px;
+  background-attachment: fixed;
 }
 
 a {
@@ -44,7 +55,7 @@ a:focus-visible,
   min-height: 100svh;
   place-items: center;
   overflow: hidden;
-  background: var(--blue);
+  background-color: var(--blue);
   color: #000000;
 }
 
@@ -231,7 +242,7 @@ a:focus-visible,
 }
 
 .page-body--blue {
-  background: var(--blue);
+  background-color: var(--blue);
   color: #000000;
 }
 
